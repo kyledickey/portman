@@ -19,7 +19,7 @@ import (
 )
 
 // API is GitHub's REST root; tests point it at a fake.
-var API = "https://api.github.com/repos/kdicusb/portman"
+var API = "https://api.github.com/repos/kyledickey/portman"
 
 type Release struct {
 	Tag        string  `json:"tag_name"`

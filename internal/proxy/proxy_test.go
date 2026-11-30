@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/kdicusb/portman/internal/config"
+	"github.com/kyledickey/portman/internal/config"
 )
 
 func TestRouting(t *testing.T) {

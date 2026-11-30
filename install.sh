@@ -1,14 +1,14 @@
 #!/bin/sh
 # Installs pm on Linux or macOS from a GitHub release.
 #
-#   curl -fsSL https://raw.githubusercontent.com/kdicusb/portman/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/kyledickey/portman/main/install.sh | sh
 #
 # PM_INSTALL_DIR  directory for pm (default /usr/local/bin)
 # PM_VERSION      release to install, like v0.2.0-beta.1 (default: newest stable)
 # PM_FROM         install from this directory, the output of make dist, instead of GitHub
 set -eu
 
-repo=kdicusb/portman
+repo=kyledickey/portman
 dir=${PM_INSTALL_DIR:-/usr/local/bin}
 gum_version=2.0.2
 

@@ -8,7 +8,7 @@ import (
 	"os"
 	"syscall"
 
-	"github.com/kdicusb/portman/internal/config"
+	"github.com/kyledickey/portman/internal/config"
 )
 
 // shareLog keeps pm.log readable by dir's owner when the service runs as root,

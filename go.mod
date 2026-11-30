@@ -1,4 +1,4 @@
-module github.com/kdicusb/portman
+module github.com/kyledickey/portman
 
 go 1.27.3
 

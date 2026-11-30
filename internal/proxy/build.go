@@ -12,7 +12,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/kdicusb/portman/internal/config"
+	"github.com/kyledickey/portman/internal/config"
 )
 
 // Header marks every page portman itself serves, carrying the daemon's version.

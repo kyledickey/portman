@@ -14,8 +14,8 @@ import (
 	"github.com/urfave/cli/v3"
 	"golang.org/x/term"
 
-	"github.com/kdicusb/portman/internal/config"
-	"github.com/kdicusb/portman/internal/ui"
+	"github.com/kyledickey/portman/internal/config"
+	"github.com/kyledickey/portman/internal/ui"
 )
 
 var configCmd = &cli.Command{

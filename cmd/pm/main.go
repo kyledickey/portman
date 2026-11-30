@@ -10,8 +10,8 @@ import (
 	"runtime/debug"
 	"strconv"
 
-	"github.com/kdicusb/portman/internal/config"
-	"github.com/kdicusb/portman/internal/ui"
+	"github.com/kyledickey/portman/internal/config"
+	"github.com/kyledickey/portman/internal/ui"
 	"github.com/urfave/cli/v3"
 	"golang.org/x/mod/semver"
 )

@@ -19,8 +19,8 @@ import (
 	"charm.land/lipgloss/v2"
 	"github.com/urfave/cli/v3"
 
-	"github.com/kdicusb/portman/internal/config"
-	"github.com/kdicusb/portman/internal/ui"
+	"github.com/kyledickey/portman/internal/config"
+	"github.com/kyledickey/portman/internal/ui"
 )
 
 var logsCmd = &cli.Command{

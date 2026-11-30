@@ -14,9 +14,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/kdicusb/portman/internal/config"
-	"github.com/kdicusb/portman/internal/proxy"
-	"github.com/kdicusb/portman/internal/ui"
+	"github.com/kyledickey/portman/internal/config"
+	"github.com/kyledickey/portman/internal/proxy"
+	"github.com/kyledickey/portman/internal/ui"
 )
 
 func TestAddListDelete(t *testing.T) {

@@ -19,9 +19,9 @@ import (
 	"time"
 
 	"github.com/kardianos/service"
-	"github.com/kdicusb/portman/internal/config"
-	"github.com/kdicusb/portman/internal/proxy"
-	"github.com/kdicusb/portman/internal/ui"
+	"github.com/kyledickey/portman/internal/config"
+	"github.com/kyledickey/portman/internal/proxy"
+	"github.com/kyledickey/portman/internal/ui"
 	"github.com/urfave/cli/v3"
 	"gopkg.in/natefinch/lumberjack.v2"
 )

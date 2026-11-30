@@ -11,8 +11,8 @@ import (
 	"github.com/kardianos/service"
 	"github.com/urfave/cli/v3"
 
-	"github.com/kdicusb/portman/internal/ui"
-	"github.com/kdicusb/portman/internal/update"
+	"github.com/kyledickey/portman/internal/ui"
+	"github.com/kyledickey/portman/internal/update"
 )
 
 var updateCmd = &cli.Command{
@@ -23,7 +23,7 @@ var updateCmd = &cli.Command{
 		out := cmd.Root().Writer
 		rel, err := update.Latest(ctx, cmd.Bool("beta"))
 		if err != nil {
-			return ui.Hint(err, "check your connection, or download a release from github.com/kdicusb/portman/releases")
+			return ui.Hint(err, "check your connection, or download a release from github.com/kyledickey/portman/releases")
 		}
 		if !update.Newer(rel.Tag, version) {
 			ui.Success(out, "pm "+version+" is up to date")

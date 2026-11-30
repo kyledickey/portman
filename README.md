@@ -22,24 +22,24 @@ portman is one binary, `pm`, with [Caddy](https://caddyserver.com) built in. It 
 On Linux or macOS, run the install script. It downloads the newest stable release, checks its checksum, and puts `pm` in `/usr/local/bin`:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/kdicusb/portman/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/kyledickey/portman/main/install.sh | sh
 ```
 
 To change what it installs, set these variables before `sh`:
 
-| Variable | Effect |
-| --- | --- |
-| `PM_INSTALL_DIR` | The directory for `pm`. The default is `/usr/local/bin`. |
-| `PM_VERSION` | A release tag to install, such as `v0.2.0-beta.1`. The default is the newest stable release. |
-| `PM_FROM` | A directory holding `make dist` output to install from, instead of GitHub. |
+| Variable         | Effect                                                                                       |
+| ---------------- | -------------------------------------------------------------------------------------------- |
+| `PM_INSTALL_DIR` | The directory for `pm`. The default is `/usr/local/bin`.                                     |
+| `PM_VERSION`     | A release tag to install, such as `v0.2.0-beta.1`. The default is the newest stable release. |
+| `PM_FROM`        | A directory holding `make dist` output to install from, instead of GitHub.                   |
 
 If you have Go, you can install with Go instead:
 
 ```sh
-go install github.com/kdicusb/portman/cmd/pm@latest
+go install github.com/kyledickey/portman/cmd/pm@latest
 ```
 
-On Windows, download `pm_<version>_windows_amd64.exe` from the [releases page](https://github.com/kdicusb/portman/releases), rename it to `pm.exe`, and put it in a folder on your `PATH`.
+On Windows, download `pm_<version>_windows_amd64.exe` from the [releases page](https://github.com/kyledickey/portman/releases), rename it to `pm.exe`, and put it in a folder on your `PATH`.
 
 Then start portman:
 
@@ -133,15 +133,15 @@ portman keeps all of its files in one directory:
 
 ## Troubleshooting
 
-| Symptom                                                      | Fix                                                                                                                          |
-| ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| `pm list` says portman isn't running.                        | Run `pm start`. If it still isn't running, run `pm logs` to see why.                                                         |
-| `pm list` says another program is using port 80.             | Stop that program, or choose another port in `pm config`. URLs then include the port, such as `http://api.localhost:8080`.   |
+| Symptom                                                      | Fix                                                                                                                                                                           |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `pm list` says portman isn't running.                        | Run `pm start`. If it still isn't running, run `pm logs` to see why.                                                                                                          |
+| `pm list` says another program is using port 80.             | Stop that program, or choose another port in `pm config`. URLs then include the port, such as `http://api.localhost:8080`.                                                    |
 | `bind: permission denied`                                    | Ports below 1024 need extra rights. `pm start` asks for sudo and grants them to the service: on macOS it runs as a root LaunchDaemon. On Linux, `pm serve` asks for sudo too. |
-| `portman is already running`                                 | Another portman holds the port. Watch it with `pm logs -f`, or stop it with `pm stop`.                                       |
-| The browser shows "isn't responding".                        | portman matched the name, but nothing answered on the app's port. Start the app, or check the port with `pm list`.           |
-| The browser shows "isn't mapped".                            | No app has that name. Run `pm list` to see the names that exist.                                                             |
-| A dev server rejects the request with "Invalid Host header". | Allow the host in the dev server's config. For Vite, set `server.allowedHosts` to `['.localhost']`.                          |
+| `portman is already running`                                 | Another portman holds the port. Watch it with `pm logs -f`, or stop it with `pm stop`.                                                                                        |
+| The browser shows "isn't responding".                        | portman matched the name, but nothing answered on the app's port. Start the app, or check the port with `pm list`.                                                            |
+| The browser shows "isn't mapped".                            | No app has that name. Run `pm list` to see the names that exist.                                                                                                              |
+| A dev server rejects the request with "Invalid Host header". | Allow the host in the dev server's config. For Vite, set `server.allowedHosts` to `['.localhost']`.                                                                           |
 
 `pm logs` prints the log as readable text. The raw JSON is in `pm.log`, in the directory listed under [Configuration](#configuration). At `log_level = 'info'` and above, the log leaves out Caddy's startup messages. Set `debug` to see everything, including each request that fails to reach an app.
 

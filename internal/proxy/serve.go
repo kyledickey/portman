@@ -12,7 +12,7 @@ import (
 	_ "github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy"
 	"github.com/fsnotify/fsnotify"
 
-	"github.com/kdicusb/portman/internal/config"
+	"github.com/kyledickey/portman/internal/config"
 )
 
 // Start serves dir's config and reloads it each time the file changes. Hand
