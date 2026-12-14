@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   release:
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.actor == 'kyledickey' && github.triggering_actor == 'kyledickey' && !github.event.pull_request.head.repo.fork && 'novmbr-sm' || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v7
         with:
