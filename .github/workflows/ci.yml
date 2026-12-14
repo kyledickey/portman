@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   ci:
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.actor == 'kyledickey' && github.triggering_actor == 'kyledickey' && !github.event.pull_request.head.repo.fork && 'novmbr-md' || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-go@v7
